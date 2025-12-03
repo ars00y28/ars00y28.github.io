@@ -32,7 +32,7 @@ University of Southern Denmark | adityarsharma114@gmail.com
 
 ## 🛠 Featured Projects
 
-### 1. [Mobile Robot Platform with HMI (SPRO1)](LINK_TO_CAR_PROJECT_HERE)
+### 1. [Mobile Robot Platform with HMI (SPRO1)](https://github.com/ars00y28/SPRO1-Mobile-Robot)
 **Role:** Embedded Developer & Mechanical Designer
 
 > **Project Goal:** Designed and built an autonomous mobile unit featuring a custom transmission and a touch-screen interface for real-time control.
@@ -41,6 +41,6 @@ University of Southern Denmark | adityarsharma114@gmail.com
 * **The Body:** Designed a custom body and component mounts in **Siemens NX**, and 3D printed it.
 * **The Interface:** Integrated a **Nextion Display** to visualize real-time RPM data and monitor battery voltage safety levels.
 
-[**View Source Code & Documentation →**](LINK_TO_CAR_PROJECT_HERE)
+[**View Source Code & Documentation →**](https://github.com/ars00y28/SPRO1-Mobile-Robot)
 
 ---
