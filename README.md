@@ -11,9 +11,11 @@ University of Southern Denmark | adityarsharma114@gmail.com
 *Bachelor of Engineering in Mechatronics | 2025 – Present*
 
 **Key Coursework:**
-* Mathematics for Engineering 1
-* Embedded Systems 1
+* Mathematics for Engineering 
+* Embedded Systems 
 * Statics and Materials
+* Dynamics
+* Electronics
 * Mechanical Design
 
 ---
@@ -22,11 +24,8 @@ University of Southern Denmark | adityarsharma114@gmail.com
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Programming** | Embedded C (Register Level) |
-| **Hardware** | Arduino Nano (ATmega328p), Nextion Touch Display, L298N Motor Driver, Optical Encoders |
-| **Protocols** | UART, I2C, PWM, Hardware Timers, ADC |
 | **Mechanical** | Siemens NX (CAD), Laser Cutting, 3D Printing |
-| **Software** | Visual Studio Code, MATLAB |
+| **Software** | Visual Studio Code, MATLAB, Python |
 
 ---
 
